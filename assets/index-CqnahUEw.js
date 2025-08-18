@@ -2149,6 +2149,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         font-size: 16px;
         font-weight: 600;
     }
+
+    & a:visited,
+    & a {
+        color: inherit;
+    }
 `,EJ=qt.header`
     display: flex;
     align-items: center;
