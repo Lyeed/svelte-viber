@@ -135,4 +135,3 @@ vite.config.ts.timestamp-*
 
 # Env files
 .env
-.env.production
