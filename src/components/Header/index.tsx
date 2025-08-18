@@ -8,7 +8,7 @@ export const Header = (): JSX.Element => (
         <Title>
             SvelteViber
             <small>
-                Where AI meets Svelte. You type an idea → the AI instantly
+                Where AI meets <a target="_blank" rel="noreferrer" href="https://svelte.dev/">Svelte</a>. You type an idea → the AI instantly
                 generates a live Svelte page → you can refine it through a
                 natural chat.
             </small>
