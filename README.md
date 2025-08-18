@@ -15,6 +15,11 @@ Currently supported models:
 
 ## Installation
 
+Requirements:
+
+- Node.js
+https://nodejs.org/en/download/current
+
 Run `npm install`
 
 **You need to setup one of the following method in order for LLM calls to works.**

@@ -13,6 +13,11 @@ export const Title = styled.h1`
         font-size: 16px;
         font-weight: 600;
     }
+
+    & a:visited,
+    & a {
+        color: inherit;
+    }
 `;
 
 export const Container = styled.header`
