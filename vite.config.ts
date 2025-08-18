@@ -6,6 +6,7 @@ import { viteStaticCopy } from "vite-plugin-static-copy";
 
 // https://vite.dev/config/
 export default defineConfig((env) => ({
+    base: env.mode === "production" ? "/svelte-viber/" : "/",
     assetsInclude: ["**/*.png"],
     publicDir: "./public",
     plugins: [
@@ -21,6 +22,7 @@ export default defineConfig((env) => ({
             ],
         }),
         favicons("src/assets/logo.webp", {
+            path: env.mode === "production" ? "/svelte-viber/" : "/",
             appName: "SvelteViber, AI powered Svelte playground",
             appDescription:
                 "SvelteViber is a playground where AI meets Svelte. You type an idea → the AI instantly generates a live Svelte page → you can refine it through a natural chat.",
