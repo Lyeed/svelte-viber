@@ -34,7 +34,7 @@ Copy `.env.example` to `.env` and set `VITE_API_ENABLE` to `true` and `VITE_API_
 
 ## Development server
 
-To start (and watch) the development application, run `npm start`
+To start (and watch) the development application, run `npm start` and go to http://localhost:8080
 
 ## Production build
 
