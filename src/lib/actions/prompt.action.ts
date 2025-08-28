@@ -5,8 +5,8 @@ import { validateFormString, validateApiKey, validateLength } from "$lib/utils/v
 import { RateLimiter } from "$lib/utils/RateLimiter";
 
 const rateLimiter = new RateLimiter(
-	parseInt(env.RATE_LIMIT_REQUESTS_PER_MINUTE || "10"),
-	parseInt(env.RATE_LIMIT_WINDOW_MS || "60000")
+	parseInt(env.RATE_LIMIT_REQUESTS_PER_WINDOW || "20"),
+	parseInt(env.RATE_LIMIT_WINDOW_MS || "30000")
 );
 
 export const validateFormData = (
