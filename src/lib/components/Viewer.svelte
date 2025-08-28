@@ -47,7 +47,7 @@
 
 	const fetchCompiledScripts = async (svelteCode: string) => {
 		compilingCode = true;
-		controller?.abort();
+		controller?.abort("Cancelled by navigation");
 		controller = new AbortController();
 
 		try {
@@ -83,7 +83,7 @@
 		fetchCompiledScripts(currentData.answer.code);
 	});
 
-	onDestroy(() => controller?.abort());
+	onDestroy(() => controller?.abort("Cancelled by navigation"));
 </script>
 
 <div class="container">

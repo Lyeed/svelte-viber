@@ -80,11 +80,9 @@
 			};
 
 			window.addEventListener("error", (event) => {
-				console.log(event);
 				createError(event.message);
 			});
 			window.addEventListener("unhandledrejection", (event) => {
-				console.log(event);
 				createError(event.reason);
 			});
 		</script>
