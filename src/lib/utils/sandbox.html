@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta
+			http-equiv="Content-Security-Policy"
+			content="
+				default-src 'none';
+				script-src 'self' 'unsafe-inline';
+				style-src 'self' 'unsafe-inline';
+				base-uri 'none';
+				form-action 'none';
+				frame-src 'none';
+				child-src 'none';
+				connect-src 'none';
+				img-src 'self' https:;
+				font-src 'none';
+				media-src 'none';
+				object-src 'none';
+				worker-src 'none';
+				manifest-src 'none'
+			"
+		/>
+		<meta
+			http-equiv="Permissions-Policy"
+			content="camera=(), microphone=(), geolocation=(), usb=(), bluetooth=(), payment=(), gyroscope=(), magnetometer=()"
+		/>
+		<script type="importmap">
+			{
+				"imports": {
+					"svelte": "/svelte/src/index-client.js",
+					"svelte/store": "/svelte/src/store/index-client.js",
+					"svelte/reactivity": "/svelte/src/reactivity/index-client.js",
+					"svelte/legacy": "/svelte/src/legacy/legacy-client.js",
+					"svelte/internal/client": "/svelte/src/internal/client/index.js",
+					"svelte/internal/flags/legacy": "/svelte/src/internal/flags/legacy.js",
+					"svelte/internal/disclose-version": "/svelte/src/internal/disclose-version.js",
+					"#client/constants": "/svelte/src/internal/client/constants.js",
+					"esm-env": "/esm-env/index.js",
+					"esm-env/browser": "/esm-env/true.js",
+					"esm-env/development": "/esm-env/true.js",
+					"esm-env/node": "/esm-env/true.js",
+					"clsx": "/clsx/dist/clsx.mjs"
+				}
+			}
+		</script>
+		<script type="module">
+			/* JAVASCRIPT */
+		</script>
+		<style>
+			/* CSS */
+			body {
+				margin: 0;
+			}
+
+			.error {
+				padding: 16px;
+				background: #f8a9a9;
+				color: #760303;
+				width: fit-content;
+				border-radius: 6px;
+				margin: 24px;
+			}
+			.error:empty {
+				display: none;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="svelte-root"></div>
+		<pre class="error"><!-- ERROR --></pre>
+		<script>
+			const createError = (message) => {
+				const element = document.createElement("pre");
+
+				element.classList.add("error");
+				element.textContent = `Runtime error: ${message}`;
+
+				document.body.append(element);
+			};
+
+			window.addEventListener("error", (event) => {
+				console.log(event);
+				createError(event.message);
+			});
+			window.addEventListener("unhandledrejection", (event) => {
+				console.log(event);
+				createError(event.reason);
+			});
+		</script>
+	</body>
+</html>

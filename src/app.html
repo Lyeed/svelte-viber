@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>SvelteViber, AI powered Svelte playground</title>
+		<meta
+			name="description"
+			content="SvelteViber is where AI meets creativity. Type an idea, and watch it transform into a live Svelte page you can preview instantly. Chat with the AI to refine, tweak, and push your code further — all in real time."
+		/>
+		<meta property="og:title" content="SvelteViber, AI powered Svelte playground" />
+		<meta
+			property="og:description"
+			content="SvelteViber is where AI meets creativity. Type an idea, and watch it transform into a live Svelte page you can preview instantly. Chat with the AI to refine, tweak, and push your code further — all in real time."
+		/>
+		<meta property="og:type" content="website" />
+		<meta property="og:image" content="https://lyeed.github.io/svelte-viber/thumbnail.jpg" />
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap"
+			rel="stylesheet"
+		/>
+
+		%sveltekit.head%
+
+		<style>
+			:root {
+				--bg-body: #0e0e0e;
+				--bg-primary: #0f1112;
+				--bg-secondary: #141518;
+
+				--border-primary: #313438;
+
+				--text-primary: #fff;
+				--text-muted: #a2a6a7;
+
+				--interactive-active: #ff4d00;
+				--interactive-focus: #dc5013;
+
+				--accent-purple: #431f6a;
+				--accent-orange: #c44a14;
+				--accent-violet: #6614ba;
+			}
+
+			html,
+			body {
+				width: 100%;
+				height: 100%;
+				display: flex;
+			}
+
+			body {
+				background: var(--bg-body);
+				color: var(--text-primary);
+				color-scheme: dark;
+				margin: 0;
+				font-family: Inter, sans-serif;
+				font-optical-sizing: auto;
+				font-style: normal;
+			}
+
+			* {
+				box-sizing: border-box;
+			}
+
+			.link:visited,
+			.link {
+				color: white;
+			}
+
+			.input {
+				padding: 0 24px;
+				background: var(--bg-secondary);
+				border-radius: 8px;
+				border: 1px solid var(--border-primary);
+				font-size: 18px;
+				min-height: 44px;
+			}
+
+			.button {
+				display: flex;
+				gap: 0.5em;
+				align-items: center;
+				justify-content: center;
+				white-space: nowrap;
+				margin: 0;
+				background: none;
+				padding: 0 16px;
+				border: 1px solid var(--border-primary);
+				border-radius: 8px;
+				font: inherit;
+				cursor: pointer;
+				height: 44px;
+				color: var(--text-primary);
+				transition:
+					background 200ms,
+					border-color 200ms,
+					color 200ms;
+				width: fit-content;
+			}
+			.button.square {
+				width: 44px;
+				padding: 0;
+			}
+			.button.loading,
+			.button:active:not(:disabled),
+			.button.toggled {
+				background: var(--interactive-active);
+				border-color: var(--interactive-active);
+			}
+			.button:disabled:not(.loading) {
+				opacity: 0.6;
+				cursor: not-allowed;
+			}
+			.button.small {
+				font-size: 14px;
+				height: 32px;
+			}
+			.button.small.square {
+				width: 32px;
+			}
+			.button.loading {
+				cursor: progress;
+			}
+			::placeholder {
+				color: var(--text-muted);
+			}
+
+			.hidden {
+				display: none;
+				visibility: hidden;
+			}
+
+			*:focus {
+				outline: 0;
+			}
+
+			*:focus-visible {
+				outline: solid var(--interactive-focus);
+			}
+
+			::-webkit-scrollbar {
+				width: 8px;
+				height: 8px;
+			}
+
+			::-webkit-scrollbar-track {
+				background: transparent;
+			}
+
+			::-webkit-scrollbar-thumb {
+				box-shadow: inset 0 0 0 1px #0e0e0e;
+				background: var(--border-primary);
+				border-radius: 10px;
+			}
+
+			.svg-inline--fa {
+				width: 1em;
+				height: 1em;
+			}
+		</style>
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>

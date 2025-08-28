@@ -1,28 +1,23 @@
 {
-    "compilerOptions": {
-        "noEmitOnError": false,
-        "sourceMap": true,
-        "module": "ESNext",
-        "target": "ESNext",
-        "jsx": "react-jsx",
-        "allowJs": true,
-        "checkJs": true,
-        "alwaysStrict": true,
-        "baseUrl": "./",
-        "moduleResolution": "Bundler",
-        "allowSyntheticDefaultImports": true,
-        "noUncheckedIndexedAccess": true,
-        "exactOptionalPropertyTypes": true,
-        "verbatimModuleSyntax": true,
-        "resolveJsonModule": true,
-        "esModuleInterop": false,
-        "strict": true,
-        "skipLibCheck": true,
-        "noImplicitAny": true,
-        "allowUnreachableCode": false,
-        "allowUnusedLabels": false,
-        "noImplicitReturns": true,
-        "noUnusedLocals": true
-    },
-    "exclude": ["node_modules", "dist", "public"]
+	"extends": "./.svelte-kit/tsconfig.json",
+	"compilerOptions": {
+		"allowJs": true,
+		"checkJs": true,
+		"esModuleInterop": true,
+		"forceConsistentCasingInFileNames": true,
+		"resolveJsonModule": true,
+		"skipLibCheck": true,
+		"sourceMap": true,
+		"strict": true,
+		"noUncheckedIndexedAccess": true,
+		"noImplicitReturns": true,
+		"noFallthroughCasesInSwitch": true,
+		"exactOptionalPropertyTypes": true,
+		"moduleResolution": "bundler"
+	}
+	// Path aliases are handled by https://svelte.dev/docs/kit/configuration#alias
+	// except $lib which is handled by https://svelte.dev/docs/kit/configuration#files
+	//
+	// To make changes to top-level options such as include and exclude, we recommend extending
+	// the generated config; see https://svelte.dev/docs/kit/configuration#typescript
 }

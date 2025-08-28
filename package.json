@@ -1,61 +1,64 @@
 {
-    "name": "svelte-viber",
-    "version": "1.0.0",
-    "description": "Generate your Svelte applications using our intelligent prompt",
-    "homepage": "https://github.com/Lyeed/svelte-viber",
-    "bugs": {
-        "url": "https://github.com/Lyeed/svelte-viber/issues"
-    },
-    "repository": {
-        "type": "git",
-        "url": "git+https://github.com/Lyeed/svelte-viber.git"
-    },
-    "license": "Polyform-Noncommercial-1.0.0",
-    "author": {
-        "name": "Gautier Jousset",
-        "email": "gautier.jousset@epitech.eu",
-        "url": "https://lyeed.github.io"
-    },
-    "type": "module",
-    "main": "index.js",
-    "scripts": {
-        "start": "vite",
-        "build": "vite build",
-        "preview": "vite preview",
-        "prettier": "prettier --write .",
-        "xo": "xo . --fix",
-        "typescript": "tsc --noEmit",
-        "predeploy": "npm run build",
-        "deploy": "gh-pages -d dist"
-    },
-    "engines": {
-        "node": ">=24.0"
-    },
-    "dependencies": {
-        "@fortawesome/fontawesome-svg-core": "6.7.2",
-        "@fortawesome/free-solid-svg-icons": "6.7.2",
-        "@fortawesome/react-fontawesome": "0.2.2",
-        "modern-normalize": "3.0.1",
-        "react": "18.2.0",
-        "react-dom": "18.2.0",
-        "styled-components": "5.3.11",
-        "svelte": "4.2.19"
-    },
-    "devDependencies": {
-        "@peterek/vite-plugin-favicons": "2.1.0",
-        "@types/node": "24.2.1",
-        "@types/react": "18.3.12",
-        "@types/react-dom": "18.3.5",
-        "@types/react-fontawesome": "1.6.8",
-        "@types/styled-components": "5.1.34",
-        "@vitejs/plugin-react": "5.0.0",
-        "gh-pages": "6.3.0",
-        "globals": "16.3.0",
-        "prettier": "3.6.2",
-        "typescript": "5.7.3",
-        "vite": "7.1.1",
-        "vite-plugin-static-copy": "3.1.1",
-        "vite-tsconfig-paths": "5.1.4",
-        "xo": "1.2.2"
-    }
+	"name": "svelte-viber",
+	"version": "1.0.0",
+	"type": "module",
+	"description": "Generate your Svelte applications using our intelligent prompt",
+	"homepage": "https://github.com/Lyeed/svelte-viber",
+	"bugs": {
+		"url": "https://github.com/Lyeed/svelte-viber/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Lyeed/svelte-viber.git"
+	},
+	"license": "Polyform-Noncommercial-1.0.0",
+	"author": {
+		"name": "Gautier Jousset",
+		"email": "gautier.jousset@epitech.eu",
+		"url": "https://lyeed.github.io"
+	},
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+		"format": "prettier --write .",
+		"lint": "prettier --check . && eslint .",
+		"test:unit": "vitest",
+		"test:e2e": "playwright test",
+		"test": "npm run test:unit && npm run test:e2e"
+	},
+	"devDependencies": {
+		"@eslint/compat": "1.2.5",
+		"@eslint/js": "9.18.0",
+		"@playwright/test": "1.55.0",
+		"@sveltejs/adapter-auto": "6.0.0",
+		"@sveltejs/kit": "2.36.3",
+		"@sveltejs/vite-plugin-svelte": "6.1.3",
+		"@vitest/browser": "3.2.4",
+		"clsx": "2.1.1",
+		"eslint": "9.18.0",
+		"eslint-config-prettier": "10.0.1",
+		"eslint-plugin-svelte": "3.0.0",
+		"globals": "16.0.0",
+		"playwright": "1.53.0",
+		"prettier": "3.6.2",
+		"prettier-plugin-svelte": "3.3.3",
+		"svelte": "5.38.5",
+		"svelte-check": "4.3.1",
+		"typescript": "5.9.2",
+		"typescript-eslint": "8.41.0",
+		"vite": "7.1.3",
+		"vite-plugin-devtools-json": "1.0.0",
+		"vite-plugin-static-copy": "3.1.2",
+		"vitest": "3.2.4",
+		"vitest-browser-svelte": "0.1.0"
+	},
+	"dependencies": {
+		"@fortawesome/fontawesome-svg-core": "7.0.0",
+		"@fortawesome/free-solid-svg-icons": "7.0.0",
+		"@fortawesome/svelte-fontawesome": "0.2.4"
+	}
 }
