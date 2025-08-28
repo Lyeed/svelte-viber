@@ -23,16 +23,9 @@
 			/ 400px 1fr;
 		background: var(--bg-primary);
 		border-radius: 12px;
-		padding: 15px 48px 24px 48px;
-		margin: 60px 60px 0;
+		padding: 8px 32px 18px 32px;
+		margin: 24px 24px 0;
 		overflow: auto;
-	}
-
-	@media screen and (max-width: 1300px) {
-		.main {
-			padding: 8px 32px 18px 32px;
-			margin: 24px 24px 0;
-		}
 	}
 
 	@media screen and (max-width: 900px) {

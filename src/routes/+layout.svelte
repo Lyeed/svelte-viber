@@ -22,13 +22,7 @@
 		display: flex;
 		flex-direction: column;
 		flex: 1;
-		padding: 60px;
-	}
-
-	@media screen and (min-width: 900px) and (max-width: 1300px) {
-		.app {
-			padding: 24px;
-		}
+		padding: 24px;
 	}
 
 	@media screen and (max-width: 900px) {
